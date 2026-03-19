@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Digital Safety Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-moderate">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="shell">
+    <section class="hero-card">
+      <div class="top-row">
+        <div>
+          <p class="eyebrow">Real-time Website Safety</p>
+          <h1>AI Digital Safety Assistant</h1>
+          <p class="subtitle">Automatic analysis of the website you are currently browsing with rules, APIs, and phishing indicators.</p>
+        </div>
+        <div class="badge-wrap">
+          <div id="statusBadge" class="status-badge moderate">Checking...</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="panel url-panel">
+          <p class="panel-label">Current website</p>
+          <div id="siteUrl" class="site-url">Loading...</div>
+          <div class="meta-row">
+            <span id="httpsChip" class="chip">Protocol</span>
+            <span id="domainChip" class="chip">Domain</span>
+            <span id="scoreChip" class="chip muted">Score</span>
+          </div>
+        </div>
+
+        <div class="panel score-panel">
+          <p class="panel-label">Risk status</p>
+          <div id="statusText" class="status-text">Analyzing...</div>
+          <p id="reasonText" class="reason-text">Please wait while the current website is checked.</p>
+        </div>
+      </div>
+
+      <div class="grid second-grid">
+        <div class="panel">
+          <p class="panel-label">Why this status?</p>
+          <ul id="reasonsList" class="reasons-list"></ul>
+        </div>
+
+        <div class="panel">
+          <p class="panel-label">Safer alternatives</p>
+          <div id="alternativesBox" class="alternatives-box">
+            <div class="empty-state">No alternative needed yet.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid second-grid">
+        <div class="panel">
+          <p class="panel-label">API summary</p>
+          <ul id="apiList" class="reasons-list"></ul>
+        </div>
+
+        <div class="panel">
+          <p class="panel-label">Settings</p>
+          <div class="alternatives-box">
+            <div class="alt-card"><a href="options.html" target="_blank" rel="noreferrer">Open API settings</a><div class="alt-domain">Add your Google Safe Browsing and VirusTotal keys here.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-row">
+        <button id="refreshBtn" class="primary-btn">Refresh current site</button>
+        <p class="footnote">Green = Safe • Blue = Moderate • Red = Dangerous</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

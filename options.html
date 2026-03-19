@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Digital Safety Assistant - Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-moderate">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <main class="options-shell">
+    <section class="options-card">
+      <p class="eyebrow">API Configuration</p>
+      <h1>Extension Settings</h1>
+      <p class="subtitle">Add your API keys to enable live phishing checks.</p>
+
+      <div class="field">
+        <label class="label" for="gsbKey">Google Safe Browsing API key</label>
+        <input id="gsbKey" class="input" type="password" placeholder="Paste Google Safe Browsing key" autocomplete="off" />
+        <p class="helper">Used for live threat matching against Google's unsafe URL lists.</p>
+      </div>
+
+      <div class="checkbox-row">
+        <input id="enableGsb" type="checkbox" />
+        <label for="enableGsb">Enable Google Safe Browsing</label>
+      </div>
+
+      <div class="field">
+        <label class="label" for="vtKey">VirusTotal API key</label>
+        <input id="vtKey" class="input" type="password" placeholder="Paste VirusTotal API key" autocomplete="off" />
+        <p class="helper">Used for community threat detections. URLs with no report may be submitted and checked later.</p>
+      </div>
+
+      <div class="checkbox-row">
+        <input id="enableVt" type="checkbox" />
+        <label for="enableVt">Enable VirusTotal</label>
+      </div>
+
+      <div class="save-row">
+        <button id="saveBtn" class="primary-btn" type="button">Save settings</button>
+        <div id="notice" class="notice">Settings not saved yet.</div>
+      </div>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

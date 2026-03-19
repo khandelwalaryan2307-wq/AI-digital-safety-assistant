@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "AI Digital Safety Assistant",
+  "version": "6.0.1",
+  "description": "Real-time phishing and unsafe website detection with Google Safe Browsing, VirusTotal, and local phishing indicators.",
+  "permissions": ["tabs", "storage", "activeTab"],
+  "host_permissions": [
+    "<all_urls>",
+    "https://safebrowsing.googleapis.com/*",
+    "https://www.virustotal.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open AI Digital Safety Assistant"
+  },
+  "options_page": "options.html"
+}
